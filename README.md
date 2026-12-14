@@ -6,6 +6,9 @@ A Windows utility: turns a game window into borderless fullscreen, and can launc
 
 Содержание: Русский · English
 
+
+![Borderless Open](main.png)
+
 ---
 
 ## Русский
