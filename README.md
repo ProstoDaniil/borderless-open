@@ -6,6 +6,8 @@ A Windows utility: turns a game window into borderless fullscreen, and can launc
 
 Содержание: Русский · English
 
+Готовая сборка: [Releases](https://github.com/ProstoDaniil/borderless-open/releases/latest)
+
 
 ![Borderless Open](main.png)
 
@@ -40,7 +42,7 @@ Borderless Open — лёгкая утилита (один файл Python), ко
 
 ### Установка
 
-    git clone https://github.com/ПростоDanil/borderless-open.git
+    git clone https://github.com/ProstoDaniil/borderless-open.git
     cd borderless-open
     pip install -r requirements.txt
     python borderless_open.py
@@ -149,7 +151,7 @@ Borderless Open is a lightweight Windows utility (a single Python file) that doe
 
 ### Installation
 
-    git clone https://github.com/ПростоDanil/borderless-open.git
+    git clone https://github.com/ProstoDaniil/borderless-open.git
     cd borderless-open
     pip install -r requirements.txt
     python borderless_open.py
